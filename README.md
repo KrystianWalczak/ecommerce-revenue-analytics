@@ -59,7 +59,6 @@ The analysis combines:
 > customer retention, seller risk, and regional performance.
 
 ### Dashboard Preview
-<!-- ADD DASHBOARD SCREENSHOTS BELOW -->
 
 ![Customer & Revenue Overview](assets/dashboard_overview.png)
 ![Product Retention](assets/products_retention.png)
@@ -71,29 +70,34 @@ The analysis combines:
 ## Deliverables
 
 ### Jupyter Notebook
-**Revenue_Analytics_Portfolio_Structured_EN.ipynb**  
-Full analytical pipeline:
-- data validation
-- Pareto analysis
-- seller concentration risk
-- product retention metrics
-- regional and platform KPIs
+**notebooks/revenue_analytics.ipynb**
 
 ### Power BI Dashboard
-- `E-commerce_Analysis.pbix`
-- `E-commerce_Analysis.pdf`
+- `dashboard/ecommerce_analysis.pbix`
+- `dashboard/ecommerce_analysis.pdf`
 
-Executive-ready visuals:
-- Customer & revenue overview
-- Product repeat rate analysis
-- Customer value vs churn by region
-- Seller revenue concentration risk
+---
 
-### Generated Outputs
-- Seller risk metrics
-- Product retention metrics
-- Regional customer KPIs
-- Platform-level KPIs (CSV exports)
+## Dataset
+
+This project uses the **Olist E-commerce Dataset (SQLite version)**.
+
+The SQLite database is publicly available on Kaggle and is **not included**
+in this repository.
+
+Dataset source:
+https://www.kaggle.com/datasets/terencicp/e-commerce-dataset-by-olist-as-an-sqlite-database
+
+To run the analysis locally:
+1. Download the SQLite database from Kaggle
+2. Create a local folder:
+   ```
+   data/
+   ```
+3. Place the database file as:
+   ```
+   data/olist.sqlite
+   ```
 
 ---
 
@@ -106,17 +110,13 @@ Executive-ready visuals:
 ---
 
 ## How to Run
-1. Place the SQLite database in:
+1. Ensure the SQLite database is available at:
    ```
    data/olist.sqlite
    ```
 2. Open and run:
    ```
-   Revenue_Analytics_Portfolio_Structured_EN.ipynb
-   ```
-3. Generated CSV outputs will appear in:
-   ```
-   outputs/
+   notebooks/02_revenue_analytics.ipynb
    ```
 
 ---
