@@ -116,7 +116,7 @@ To run the analysis locally:
    ```
 2. Open and run:
    ```
-   notebooks/02_revenue_analytics.ipynb
+   notebooks/revenue_analytics.ipynb
    ```
 
 ---
